@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined the Department of EEE at **BRAC University** as an **Adjunct Lecturer**.
+Joined the EEE department at BRAC University as an adjunct lecturer.

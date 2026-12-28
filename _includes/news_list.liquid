@@ -15,7 +15,7 @@
         hidden
       {% endif %}
     >
-      <div class="news-date">{{ item.date | date: '%b %d, %Y' }}</div>
+      <div class="news-date">{{ item.date | date: '%b %Y' }}</div>
       <div class="news-text">{{ item.content | remove: '<p>' | remove: '</p>' | strip }}</div>
     </div>
   {% endfor %}

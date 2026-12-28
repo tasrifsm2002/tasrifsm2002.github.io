@@ -2,46 +2,38 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Courses, teaching interests and philosophy.
+description: I am a full-time lecturer at BRAC University, and I have also taught labs at BUET.
 nav: true
 nav_order: 5
 ---
 
-I teach in the Department of Electrical and Electronic Engineering at [BRAC University](https://www.bracu.ac.bd/), where I am a full-time lecturer (since September 2026, after serving as an adjunct lecturer from July 2026), and I taught laboratory courses at [BUET](https://www.buet.ac.bd/) as an adjunct lecturer (June – September 2026).
 
-## Courses taught
+<h2 class="section-title">Courses</h2>
+{% for g in site.data.courses %}
+<div class="course-group">
+  <div class="course-place"><h3>{{ g.place }}</h3><p>{{ g.period }}</p></div>
+  <div class="course-grid">
+    {% for c in g.courses %}
+    <div class="course"><i class="fa-solid {{ c.icon }}"></i><p class="code">{{ c.code }}</p><p class="name">{{ c.title }}</p><p class="parts">{% if c.parts.size > 1 %}Lecture and lab{% else %}{{ c.parts[0] }}{% endif %}</p></div>
+    {% endfor %}
+  </div>
+</div>
+{% endfor %}
 
-<div class="table-responsive">
-  <table class="table table-sm teaching-table">
-    <thead>
-      <tr><th>Course</th><th>Title</th><th>Institution</th><th>Period</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>EEE 343</td><td>Digital Signal Processing</td><td>BRAC University</td><td>2026</td></tr>
-      <tr><td>EEE 343L</td><td>Digital Signal Processing Laboratory</td><td>BRAC University</td><td>2026</td></tr>
-      <tr><td>EEE 101L</td><td>Electrical Circuit I Laboratory</td><td>BRAC University</td><td>2026</td></tr>
-      <tr><td>EEE 203L</td><td>Electrical Circuit II Laboratory</td><td>BRAC University</td><td>2026</td></tr>
-      <tr><td>EEE 208</td><td>Electronic Circuits II Laboratory</td><td>BUET</td><td>2026</td></tr>
-      <tr><td>EEE 310</td><td>Communication Systems I Laboratory</td><td>BUET</td><td>2026</td></tr>
-      <tr><td>EEE 260</td><td>Electrical and Electronic Technology Sessional</td><td>BUET</td><td>2026</td></tr>
-    </tbody>
-  </table>
+<h2 class="section-title">Teaching philosophy</h2>
+<div class="prose">
+<p>I want my students to understand why a circuit or a device behaves the way it does, and not only how to compute an answer. In laboratory courses I try to connect every experiment back to the theory behind it, and to the question an engineer would ask: what do I expect to measure, and what does it mean when the result is different?</p>
+<p>For me, teaching and research help each other. Research keeps me close to open problems and to the tools of the field, and teaching makes me explain those ideas clearly. I aim for a classroom where students are comfortable asking questions and learn by building and debugging. I hope they leave with habits they can use anywhere: stating their assumptions, checking results against theory, and writing down what they did.</p>
 </div>
 
-## Teaching interests
+<h2 class="section-title">What I would like to teach</h2>
+<ul class="chips">
+  <li>Solid state devices</li><li>Compound semiconductors</li><li>Semiconductor physics</li><li>Optoelectronics</li><li>Electrical properties of materials</li><li>VLSI</li><li>Analog IC design</li><li>Digital electronics</li><li>Microprocessors and embedded systems</li>
+</ul>
 
-- **Device physics and materials:** Solid State Devices, Compound Semiconductor Devices, Semiconductor Physics, Optoelectronics, and Electrical Properties of Materials.
-- **Circuits and systems:** VLSI Circuits and Design, Analog Integrated Circuit Design, Digital Electronics, and Microprocessor and Embedded Systems.
+<h2 class="section-title">Outside the classroom</h2>
+<div class="teach-points two">
+  <div><h3>Bangladesh Mathematical Olympiad</h3><p>On the academic team since 2022. I mentor students and help run the national contests.</p></div>
+  <div><h3>BUET EEE Day 2026</h3><p>I ran the Integration Bee, managed the EEE Olympiad and coordinated the cultural programme.</p></div>
+</div>
 
-## Teaching philosophy
-
-I want my students to understand why a circuit or a device behaves the way it does, not only how to compute an answer. In laboratory courses I try to connect every experiment back to the underlying theory, and to the practical question an engineer would ask: what do I expect to measure, and what does it mean when the result differs?
-
-I believe teaching and research strengthen each other. Research keeps me close to open problems and to the tools of the field, such as circuit simulators, device models and measurement, and teaching forces me to explain those ideas clearly. I aim for a classroom where students are comfortable asking questions, learn by building and debugging, and leave with habits they can reuse: stating assumptions, checking results against theory, and documenting their work.
-
-## Mentoring and academic contributions
-
-- **Academic Team Member, Bangladesh Mathematical Olympiad (BdMO), 2022 – present:** mentored students and helped organise national-level mathematics competitions over four consecutive years.
-- **Co-Organizer, BUET EEE Day 2026:** ran the Integration Bee competition, managed the EEE Olympiad and coordinated the departmental cultural programme.
-
-For my full academic record, see my [CV](/cv/).

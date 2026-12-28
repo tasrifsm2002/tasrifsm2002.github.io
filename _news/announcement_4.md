@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined the Department of EEE at **BRAC University** as a full-time **Lecturer**, after serving as an adjunct lecturer there since July 2026.
+Became a full-time lecturer in EEE at BRAC University.

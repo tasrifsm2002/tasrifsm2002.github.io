@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Co-organized **BUET EEE Day 2026**, helping run the department's Integration Bee competition and EEE Olympiad.
+Helped organise BUET EEE Day 2026, including the Integration Bee and the EEE Olympiad.

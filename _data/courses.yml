@@ -1,0 +1,13 @@
+# Courses on the Teaching page. "parts" can be Lecture, Lab or both.
+- place: BRAC University
+  period: July 2026 to now
+  courses:
+    - { code: EEE 343, title: Digital Signal Processing, parts: [Lecture, Lab], icon: fa-wave-square }
+    - { code: EEE 101L, title: Electrical Circuit I, parts: [Lab], icon: fa-bolt }
+    - { code: EEE 203L, title: Electrical Circuit II, parts: [Lab], icon: fa-plug }
+- place: BUET
+  period: June to September 2026
+  courses:
+    - { code: EEE 208, title: Electronic Circuits II, parts: [Lab], icon: fa-microchip }
+    - { code: EEE 310, title: Communication Systems I, parts: [Lab], icon: fa-tower-broadcast }
+    - { code: EEE 260, title: Electrical and Electronic Technology, parts: [Lab], icon: fa-screwdriver-wrench }

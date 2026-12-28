@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined the Department of EEE at **BUET** as an **Adjunct Lecturer**.
+Joined the EEE department at BUET as an adjunct lecturer.

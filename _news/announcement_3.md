@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received the BUET **Dean's List Award** and **University Merit Scholarship** for the 2024-2025 academic year.
+Received the Dean's List Award and the University Merit Scholarship at BUET for 2024–2025.

@@ -2,16 +2,12 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Theses and publications, newest first.
+description: My thesis is here for now. Papers will follow.
 nav: true
 nav_order: 3
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
+<!-- To add a paper, add an entry to _bibliography/papers.bib -->
 
 <div class="publications">
 

@@ -1,19 +1,20 @@
 ---
 layout: page
 title: "Chromabot"
-description: "An autonomous line-follower that reads colour-encoded commands in real time with three I2C RGB sensors."
+description: "A robot that follows a line and treats its colour as an instruction: turn, go straight or stop. Three colour sensors watch the floor and an STM32 drives the wheels."
 importance: 6
 category: "Embedded Systems & Control"
 lab: "Microprocessor & Embedded Systems Laboratory"
 tools: "STM32 ARM Cortex-M, C firmware, I2C, TCS34725 RGB sensors"
 drive: "https://drive.google.com/drive/folders/1QOnFQJ1fTHPaK4lvEyN6nKUBoHGp0kdV?usp=sharing"
 redirect: "https://drive.google.com/drive/folders/1QOnFQJ1fTHPaK4lvEyN6nKUBoHGp0kdV?usp=sharing"
+short: "Line-following robot that reads the colour of the line as a command."
+result: "Read red, green and blue correctly in every bright-light test"
+team: "Team of four"
+image: "/assets/img/projects/chromabot.jpg"
+alt: "Chromabot from above: a four-wheeled robot with a microcontroller, motor drivers and a lot of coloured wires"
 ---
 
-_Microprocessor & Embedded Systems Laboratory_
-
-Built an autonomous robot that interprets colour-encoded commands in real time via three I2C RGB sensors. Developed the full firmware stack, including colour-classification logic and PWM motor control.
-
-**Tools:** STM32 ARM Cortex-M, C firmware, I2C, TCS34725 RGB sensors
+A robot that follows a line and treats its colour as an instruction: turn, go straight or stop. Three colour sensors watch the floor and an STM32 drives the wheels.
 
 [Project files on Google Drive](https://drive.google.com/drive/folders/1QOnFQJ1fTHPaK4lvEyN6nKUBoHGp0kdV?usp=sharing)

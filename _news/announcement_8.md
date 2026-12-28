@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started my **M.Sc.** in Electrical and Electronic Engineering (Electronics and Photonics major) at **BUET**.
+Started my M.Sc. in EEE at BUET, majoring in Electronics and Photonics.

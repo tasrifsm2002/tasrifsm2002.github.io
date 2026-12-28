@@ -9,7 +9,7 @@ last_name: Tasrif
 contact_note: >
   Feel free to reach out by email, or connect with me on GitHub and LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic website of Md. Shahriyar Mahmud Tasrif: researcher, educator and engineer. Lecturer in EEE at BRAC University and M.Sc. student at BUET, working on spintronic devices, emerging materials and energy-efficient computing architectures.
+  Md. Shahriyar Mahmud Tasrif is a lecturer in EEE at BRAC University and an M.Sc. student at BUET. He works on spintronic devices, non-volatile memory and neuromorphic hardware.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -83,14 +83,14 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 930px
+max_width: 1020px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -209,6 +209,20 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  # al-folio sample content: not part of this site
+  - _posts/
+  - _books/
+  - _teachings/
+  - _pages/blog.md
+  - _pages/repositories.md
+  - assets/audio/
+  - assets/jupyter/
+  - assets/plotly/
+  - assets/bibliography/
+  - assets/json/table_data.json
+  - assets/img/prof_pic.jpg
+  - assets/img/prof_pic_color.png
+  - assets/img/rhino.png
   - AGENTS.md
   - CLAUDE.md
   - test/

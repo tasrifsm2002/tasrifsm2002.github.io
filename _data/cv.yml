@@ -10,13 +10,13 @@ name: Md. Shahriyar Mahmud Tasrif
 designation: Lecturer, Department of Electrical and Electronic Engineering, BRAC University
 location: Dhaka, Bangladesh
 emails:
-  - label: Professional
-    address: mahmud.tasrif@bracu.ac.bd
-  - label: Personal
+  - label: Email
     address: tasrif.sm2002@gmail.com
 links:
   - label: GitHub
     url: https://github.com/tasrifsm2002
+  - label: BRACU profile
+    url: https://engineering.bracu.ac.bd/profile/md-shahriyar-mahmud-tasrif
   - label: LinkedIn
     url: https://www.linkedin.com/in/shahriyar-mahmud-tasrif-7b7450227/
 summary: >
@@ -29,18 +29,18 @@ sections:
   - title: Education
     type: entries
     items:
-      - heading: Master of Science (M.Sc.) in Electrical and Electronic Engineering
+      - heading: M.Sc. in Electrical and Electronic Engineering
         place: Bangladesh University of Engineering and Technology (BUET), Dhaka
         period: October 2026 - Present
         lines:
           - "Major: Electronics and Photonics."
 
-      - heading: Bachelor of Science (B.Sc.) in Electrical and Electronic Engineering
+      - heading: B.Sc. in Electrical and Electronic Engineering
         place: Bangladesh University of Engineering and Technology (BUET), Dhaka
         period: December 2021 - June 2026
         lines:
           - "Major: Electronics and Photonics."
-          - "**CGPA: 3.94/4.00** (top 6% of the class); perfect 4.00 GPA in the final three terms."
+          - "**CGPA: 3.94/4.00** (top 6% of the class), with a perfect 4.00 in each of the last three terms."
           - "Undergraduate thesis defended June 2026, supervised by Dr. Orchi Hassan."
 
       - heading: Higher Secondary Certificate (HSC)
@@ -55,9 +55,9 @@ sections:
         lines:
           - "GPA: 4.94/5.00"
     notes:
-      - label: "Relevant coursework - Major (Electronics, Photonics, VLSI and Digital Systems)"
+      - label: Coursework in my major
         text: "Compound Semiconductor Devices, Solid State Devices, Nano-electronics and Nanotechnology, Optoelectronics, Semiconductor and Nano Devices, Fabrication and Processing Technology, Electrical Properties of Materials, VLSI Circuits and Design, Analog Integrated Circuit Design, Microprocessor and Embedded Systems, Digital Electronics, Engineering Electromagnetics."
-      - label: "Relevant coursework - Breadth (Power, Communication and Circuits)"
+      - label: Other coursework
         text: "Digital Signal Processing, Continuous Signals and Linear Systems, Control Systems, Communication Systems (I and II), Power Electronics, Power Systems, Energy Conversion (I and II), Electrical and Electronic Circuits (4 courses)."
 
   - title: Research Experience
@@ -73,10 +73,10 @@ sections:
 
       - heading: "Spintronic Non-Volatile Memory: Device Physics and Circuit Design"
         place: "Undergraduate research, Dept. of EEE, BUET. Supervisor: [Dr. Orchi Hassan](https://orchi.buet.ac.bd)"
-        period: March 2025 - Present
+        period: March 2025 - June 2026
         lines:
-          - "Investigating Spin-Transfer Torque (STT) and Spin-Orbit Torque (SOT) switching in Magnetic Tunnel Junctions (MTJs) for next-generation Non-Volatile Memory (NVM) architectures."
-          - "Extending this work toward two-dimensional material platforms, modelling memristive and spintronic device behaviour for synaptic and neuronal emulation in neuromorphic hardware."
+          - "Investigated Spin-Transfer Torque (STT) and Spin-Orbit Torque (SOT) switching in Magnetic Tunnel Junctions (MTJs) for next-generation Non-Volatile Memory (NVM) architectures."
+          - "Extended this work toward two-dimensional material platforms, modelling memristive and spintronic device behaviour for synaptic and neuronal emulation in neuromorphic hardware."
 
   - title: Teaching Experience
     type: entries
@@ -103,15 +103,6 @@ sections:
       - label: "Teaching interests"
         text: "Solid State Devices, Compound Semiconductor Devices, Semiconductor Physics, Optoelectronics, Electrical Properties of Materials, VLSI Circuits and Design, Analog Integrated Circuit Design, Digital Electronics, Microprocessor and Embedded Systems. Full details are on the [Teaching](/teaching/) page."
 
-  - title: Publications and Preprints
-    type: entries
-    items:
-      - heading: "Voltage Controlled High-Frequency Pulse Width Modulation Generation based on Spin Hall Nano-Oscillator"
-        place: "B.Sc. thesis, Dept. of EEE, BUET"
-        period: June 2026
-        lines:
-          - "Supervisor: Dr. Orchi Hassan. Abstract and details on the [Publications](/publications/) page."
-
   - title: Industrial Experience
     type: entries
     items:
@@ -123,29 +114,23 @@ sections:
           - "Practised area-efficient layout, impedance matching and power-aware RTL design."
           - "Performed DRC/LVS physical verification and design closure using industry-standard EDA tools."
 
-  - title: Awards and Scholarships
+  - title: Awards
     type: entries
     items:
       - heading: Dean's List Award, BUET
         period: 2022 - 2026
         lines:
-          - "Awarded for a GPA of 3.75 or above in both regular terms of an academic year; received in every academic year."
-
+          - "Every academic year. Needs a GPA of 3.75 or above in both regular terms."
       - heading: University Merit Scholarship, BUET
         period: 2022 - 2026
         lines:
-          - "Awarded to the top 40 students of the Engineering Faculty based on term examination results; received in every academic year."
-
+          - "Every academic year. Goes to the top 40 students in the Engineering Faculty."
       - heading: Bachelor's Degree with Honors, BUET
         period: "2026"
-        lines:
-          - "Awarded for graduating with an overall CGPA of 3.75 or better (final CGPA 3.94/4.00)."
-
-      - heading: Champion, Bangladesh Mathematical Olympiad (Regional Level)
-
+      - heading: Champion, Bangladesh Mathematical Olympiad (Regional)
       - heading: Champion, DMRC Science Club Mathematics Olympiad
 
-  - title: Technical Skills
+  - title: Skills
     type: skills
     items:
       - label: Programming and scripting
@@ -153,27 +138,25 @@ sections:
       - label: EDA and simulation
         text: HSPICE, Cadence Virtuoso, Cadence Spectre, Cadence Innovus, ADS, Quartus Altera, Vivado Xilinx, Microwind, DSCH, Proteus, LTSpice, OrCAD PSpice, PSAF
       - label: Hardware
-        text: FPGA (Xilinx/Altera); microcontrollers (ARM - STM32, Raspberry Pi; AVR - Arduino)
+        text: "FPGA (Xilinx and Altera), STM32 (ARM), Raspberry Pi, Arduino (AVR)"
       - label: Spoken languages
         text: Bangla (native), English (fluent), Hindi (conversational), Spanish (basic)
 
-  - title: Selected Projects
+  - title: Projects
     type: projects # filled automatically from the _projects folder
     note: "Each project title links to its files on Google Drive."
 
-  - title: Leadership and Academic Activities
+  - title: Activities
     type: entries
     items:
       - heading: Academic Team Member, Bangladesh Mathematical Olympiad (BdMO)
         period: January 2022 - Present
         lines:
-          - "Mentored students and helped organise national-level mathematics competitions over four consecutive years."
-
-      - heading: Co-Organizer, BUET EEE Day 2026
-        place: Department of EEE, BUET
+          - "Mentor students and help run the national contests."
+      - heading: Co-organiser, BUET EEE Day 2026
         period: "2026"
         lines:
-          - "Ran the Integration Bee competition (University/College level), managed the EEE Olympiad and coordinated the departmental cultural programme."
+          - "Ran the Integration Bee, managed the EEE Olympiad and coordinated the cultural programme."
 
   - title: References
     type: references
