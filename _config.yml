@@ -99,7 +99,7 @@ max_width: 1020px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: /assets/img/link-preview.jpg # The picture shown when a page of this site is shared
+og_image: https://tasrifsm2002.github.io/assets/img/link-preview.jpg # The picture shown when a page of this site is shared
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
